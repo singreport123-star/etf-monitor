@@ -1,0 +1,294 @@
+{
+    "etf_id": "00988A",
+    "date": "2026-12-24",
+    "holdings": [
+        {
+            "id": "SPCX US",
+            "name": "SPACE EXPLORATION TECHN-CL A",
+            "share": 665000
+        },
+        {
+            "id": "PLTR US",
+            "name": "PALANTIR TECHNOLOGIES INC-A",
+            "share": 410000
+        },
+        {
+            "id": "ANT US",
+            "name": "ANTHROPIC PBC-CL A",
+            "share": 585157
+        },
+        {
+            "id": "PANW US",
+            "name": "PALO ALTO NETWORKS INC",
+            "share": 160000
+        },
+        {
+            "id": "NTSK US",
+            "name": "NETSKOPE INC-CL A",
+            "share": 1700000
+        },
+        {
+            "id": "3443",
+            "name": "創意",
+            "share": 240000
+        },
+        {
+            "id": "NET US",
+            "name": "CLOUDFLARE INC - CLASS A",
+            "share": 120000
+        },
+        {
+            "id": "BE US",
+            "name": "BLOOM ENERGY CORP- A",
+            "share": 210000
+        },
+        {
+            "id": "OKTA US",
+            "name": "OKTA INC",
+            "share": 190000
+        },
+        {
+            "id": "APP US",
+            "name": "APPLOVIN CORP-CLASS A",
+            "share": 68000
+        },
+        {
+            "id": "CRWD US",
+            "name": "CROWDSTRIKE HOLDINGS INC - A",
+            "share": 130000
+        },
+        {
+            "id": "COHR US",
+            "name": "COHERENT INC",
+            "share": 130569
+        },
+        {
+            "id": "3017",
+            "name": "奇鋐",
+            "share": 400000
+        },
+        {
+            "id": "ZS US",
+            "name": "ZSCALER INC",
+            "share": 100145
+        },
+        {
+            "id": "AMZN US",
+            "name": "AMAZON.COM INC(亞馬遜公司)",
+            "share": 100000
+        },
+        {
+            "id": "009150 KS",
+            "name": "Samsung Electro-Mechanics co(009150 ks)",
+            "share": 36000
+        },
+        {
+            "id": "MRNA US",
+            "name": "MODERNA INC",
+            "share": 100000
+        },
+        {
+            "id": "3711",
+            "name": "日月光投控",
+            "share": 1500000
+        },
+        {
+            "id": "SNOW US",
+            "name": "SNOWFLAKE INC-CLASS A(Snowflake公司)",
+            "share": 80000
+        },
+        {
+            "id": "3697 JP",
+            "name": "SHIFT INC",
+            "share": 3000000
+        },
+        {
+            "id": "2454",
+            "name": "聯發科",
+            "share": 207000
+        },
+        {
+            "id": "META US",
+            "name": "META PLATFORMS INC(Meta平台公司)",
+            "share": 30000
+        },
+        {
+            "id": "SAIL US",
+            "name": "SAILPOINT INC",
+            "share": 750000
+        },
+        {
+            "id": "2383",
+            "name": "台光電",
+            "share": 140000
+        },
+        {
+            "id": "MSFT US",
+            "name": "MICROSOFT CORP(微軟公司)",
+            "share": 30000
+        },
+        {
+            "id": "AMD US",
+            "name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
+            "share": 27000
+        },
+        {
+            "id": "GOOGL US",
+            "name": "ALPHABET INC-CL A(Alphabet公司)",
+            "share": 44000
+        },
+        {
+            "id": "6324 JP",
+            "name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
+            "share": 225800
+        },
+        {
+            "id": "CBRS US",
+            "name": "CEREBRAS SYSTEMS INC - A",
+            "share": 60000
+        },
+        {
+            "id": "3037",
+            "name": "欣興",
+            "share": 353000
+        },
+        {
+            "id": "6532 JP",
+            "name": "BAYCURRENT CONSULTING INC",
+            "share": 60000
+        }
+    ],
+    "market_prices": {
+        "DDOG US": 6748.66,
+        "285A JP": 1857.3,
+        "MSFT US": 15166.15,
+        "CRWD US": 8467.07,
+        "VIAV US": 1209.3,
+        "6532 JP": 3042.62,
+        "6997 JP": 304.56,
+        "009150 KS": 22950.95,
+        "3443": 6030.0,
+        "3665": 1145.0,
+        "CRCL US": 1526.66,
+        "NOK US": 276.7,
+        "HOOD US": 2481.08,
+        "IREN US": 446.3,
+        "SOI FP": 3753.45,
+        "3081": 1345.0,
+        "2360": 870.0,
+        "ENR GY": 4787.33,
+        "COHR US": 9406.61,
+        "2383": 3090.0,
+        "GOOGL US": 9592.4,
+        "6920 JP": 7659.59,
+        "5706 JP": 249.29,
+        "4979": 278.5,
+        "DASH US": 5803.84,
+        "MRNA US": 8121.27,
+        "AVGO US": 13216.66,
+        "5801 JP": 409.25,
+        "LITE US": 22770.38,
+        "7826 JP": 1756.25,
+        "4180 JP": 280.92,
+        "000660 KS": 29077.79,
+        "6274": 509.0,
+        "3711": 496.5,
+        "TSEM US": 4840.17,
+        "V US": 14304.63,
+        "2308": 990.0,
+        "ANT US": 4909.26,
+        "300757 CH": 1004.18,
+        "6869 HK": 323.62,
+        "CBRS US": 4673.88,
+        "AMZN US": 8913.37,
+        "IFX GY": 1731.25,
+        "AAPL US": 11306.51,
+        "6324 JP": 1286.37,
+        "MU US": 26447.2,
+        "ZS US": 9461.15,
+        "6223": 2970.0,
+        "NET US": 13157.48,
+        "NBIS US": 3285.07,
+        "010120 KS": 3846.57,
+        "1303": 183.5,
+        "VECO US": 1296.24,
+        "AAOI US": 1137.23,
+        "APP US": 16402.55,
+        "3308 HK": 1863.14,
+        "CRDO US": 3333.34,
+        "3017": 2115.0,
+        "SAIL US": 949.79,
+        "006400 KS": 10660.21,
+        "6278 JP": 2132.15,
+        "HOT GY": 12506.8,
+        "NOW US": 2598.11,
+        "BE US": 6966.19,
+        "4062 JP": 1118.22,
+        "3037": 532.0,
+        "ARM US": 6519.23,
+        "PANW US": 16306.68,
+        "TER US": 8076.64,
+        "META US": 23884.8,
+        "007660 KS": 1830.64,
+        "301377 CH": 741.73,
+        "NTRA US": 10746.16,
+        "FORM US": 2694.64,
+        "600183 CH": 277.35,
+        "CIEN US": 9704.8,
+        "AMD US": 16692.81,
+        "7769": 2445.0,
+        "INTC US": 1957.09,
+        "3697 JP": 253.13,
+        "8035 JP": 1629.13,
+        "5803 JP": 478.98,
+        "3110 JP": 464.43,
+        "6981 JP": 1073.35,
+        "KLAC US": 4860.99,
+        "268A JP": 269.4,
+        "6963 JP": 630.96,
+        "LMT US": 20159.71,
+        "2327": 319.0,
+        "AXTI US": 1345.5,
+        "5274": 10620.0,
+        "AMAT US": 10504.5,
+        "6976 JP": 1515.55,
+        "PLTR US": 6844.53,
+        "AEM US": 5558.21,
+        "6857 JP": 5488.03,
+        "GEV US": 27180.12,
+        "NVDA US": 4675.86,
+        "WDC US": 12114.47,
+        "3436 JP": 464.63,
+        "6515": 2665.0,
+        "ORCL US": 3999.48,
+        "NTSK US": 1280.37,
+        "2303": 82.1,
+        "7532 JP": 150.3,
+        "COIN US": 3201.1,
+        "SNOW US": 9815.88,
+        "SPCX US": 5017.36,
+        "9988 HK": 354.25,
+        "6871 JP": 1918.54,
+        "AEHR US": 1911.47,
+        "2454": 3510.0,
+        "GLW US": 3660.62,
+        "MPWR US": 50664.24,
+        "STM US": 1557.41,
+        "TSLA US": 12943.92,
+        "7220 JP": 417.34,
+        "TWLO US": 5895.41,
+        "005930 KS": 4466.66,
+        "FTNT US": 6450.8,
+        "AIXA GY": 1056.12,
+        "6787 JP": 2079.61,
+        "MRVL US": 5782.02,
+        "SNDK US": 3036.47,
+        "OKTA US": 7412.82,
+        "603256 CH": 309.78,
+        "300408 CH": 294.33,
+        "VSH US": 876.72,
+        "STX US": 20221.53,
+        "6762 JP": 513.64,
+        "2330": 2065.0
+    }
+}
